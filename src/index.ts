@@ -16,7 +16,7 @@ async function main() {
     process.exit(1);
   }
 
-  console.log("🤖 J.A.R.V.I.S. - Initializing...\n");
+  console.log("🤖 Second Assistant - Initializing...\n");
 
   // Initialize Anthropic client
   const client = new Anthropic({ apiKey });
@@ -39,7 +39,7 @@ async function main() {
 
     if (textContent && textContent.type === "text") {
       console.log("✅ API Connection Successful!\n");
-      console.log("J.A.R.V.I.S.:", textContent.text);
+      console.log("Second Assistant:", textContent.text);
       console.log("\n🎉 Milestone 1 Complete: Hello World com IA");
     }
   } catch (error) {

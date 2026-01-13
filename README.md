@@ -1,4 +1,4 @@
-# J.A.R.V.I.S. - Personal AI Assistant
+# Second Assistant - Personal AI Assistant
 
 > 🤖 Assistente de IA pessoal com memória persistente e automação desktop
 
@@ -60,7 +60,7 @@ npm run dev
 ## 🏗️ Estrutura do Projeto
 
 ```
-jarvis-amoleca/
+second-assistant/
 ├── src/
 │   ├── core/           # Lógica principal do agent
 │   ├── providers/      # Integrações (AI, Memory)

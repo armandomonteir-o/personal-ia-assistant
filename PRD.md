@@ -1,4 +1,4 @@
-# PRD - Assistente de IA Pessoal (J.A.R.V.I.S.) - Fase 1 (MVP)
+# PRD - Assistente de IA Pessoal (Second Assistant) - Fase 1 (MVP)
 
 **Versão:** 1.0
 **Data:** 2026-01-13
@@ -11,7 +11,7 @@
 
 ### 1.1 Elevator Pitch
 
-> **J.A.R.V.I.S.** é um assistente de IA pessoal rodando localmente no terminal, capaz de lembrar de conversas passadas e executar comandos no seu computador. Pense em um ChatGPT com memória persistente e superpoderes de automação desktop - tudo começando com um CLI minimalista.
+> **Second Assistant** é um assistente de IA pessoal rodando localmente no terminal, capaz de lembrar de conversas passadas e executar comandos no seu computador. Pense em um ChatGPT com memória persistente e superpoderes de automação desktop - tudo começando com um CLI minimalista.
 
 ### 1.2 Problema que Resolve
 
@@ -78,7 +78,7 @@ Na Fase 1, o assistente será capaz de:
       "id": "uuid-v4",
       "timestamp": "2026-01-13T10:30:05Z",
       "role": "assistant",
-      "content": "Seu projeto principal é o J.A.R.V.I.S..."
+      "content": "Seu projeto principal é o Second Assistant.."
     }
   ],
   "metadata": {
@@ -623,7 +623,7 @@ MAX_CONTEXT_MESSAGES=50
 
 ## 10. Conclusão
 
-Este PRD define um caminho claro e executável para construir o J.A.R.V.I.S. MVP em 4 semanas. O foco está em **validar a ideia rapidamente** sem se perder em otimizações prematuras.
+Este PRD define um caminho claro e executável para construir o Second Assistant MVP em 4 semanas. O foco está em **validar a ideia rapidamente** sem se perder em otimizações prematuras.
 
 **Princípios Guia:**
 

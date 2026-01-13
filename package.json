@@ -1,7 +1,7 @@
 {
-  "name": "jarvis-personal-assistant",
+  "name": "second-assistant",
   "version": "1.0.0",
-  "description": "J.A.R.V.I.S. - Assistente de IA Pessoal com memória persistente e automação desktop",
+  "description": "Second Assistant - Assistente de IA Pessoal com memória persistente e automação desktop",
   "main": "dist/index.js",
   "scripts": {
     "dev": "ts-node src/index.ts",
