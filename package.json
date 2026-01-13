@@ -8,7 +8,8 @@
     "build": "tsc",
     "start": "node dist/index.js",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "test:memory": "ts-node src/test-memory.ts"
+    "test:memory": "ts-node src/test-memory.ts",
+    "test:tool": "ts-node src/test-tool.ts"
   },
   "keywords": [
     "ai",
