@@ -27,6 +27,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.71.2",
     "dotenv": "^17.2.3",
+    "openai": "^6.16.0",
     "zod": "^4.3.5"
   }
 }
